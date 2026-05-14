@@ -1,0 +1,15 @@
+{
+  "sender_name": "비전공자의 터미널 - 김은혜",
+  "sender_email": "your-email@example.com",
+  "smtp_host": "smtp.gmail.com",
+  "smtp_port": 465,
+  "smtp_user": "your-email@example.com",
+  "smtp_password": "your-app-password",
+  "recipients": [
+    "recipient1@example.com",
+    "recipient2@example.com"
+  ],
+  "send_weekly": false,
+  "send_day": "Wednesday",
+  "send_time": "08:00"
+}

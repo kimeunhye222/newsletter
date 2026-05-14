@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>비전공자의 터미널 구독</title>
+    <link rel="stylesheet" href="static/style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <div class="page-card">
+        <h1>비전공자의 터미널 뉴스레터 구독</h1>
+        <p>매주 수요일 오전 10시에 자동 발송되는 뉴스레터입니다. 개발 학습, 자격증 준비, 커리어 성장과 관련된 핵심 기사를 Google News RSS에서 자동으로 수집하여 전달합니다.</p>
+
+        <form id="subscribe-form">
+          <label for="email">이메일 주소</label>
+          <input type="email" id="email" name="email" placeholder="example@gmail.com" required />
+          <button type="submit">구독하기</button>
+        </form>
+
+        <div id="status" class="status-message info">구독하려면 이메일을 입력하고 버튼을 눌러주세요.</div>
+
+        <section style="margin-top: 28px;">
+          <h2>서비스 안내</h2>
+          <ul>
+            <li>수집 키워드: 로드킬, 생태통로, 야생동물 이동통로, 동물 찻길 사고</li>
+            <li>발송 주기: 매주 수요일 오전 10시</li>
+            <li>이메일 발송: Gmail SMTP</li>
+            <li>구독 정보 저장: Supabase</li>
+          </ul>
+          <p>앱을 실행한 후 <strong>http://localhost:5000</strong>에서 구독 페이지를 확인하세요.</p>
+        </section>
+      </div>
+    </div>
+    <script src="static/app.js"></script>
+  </body>
+</html>
